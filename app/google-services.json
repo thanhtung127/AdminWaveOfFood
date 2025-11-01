@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "278999927969",
+    "firebase_url": "https://waves-of-food-d1318-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "waves-of-food-d1318",
+    "storage_bucket": "waves-of-food-d1318.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:278999927969:android:f5384bb29f5fd18de8b4e0",
+        "android_client_info": {
+          "package_name": "com.example.adminwavesoffood"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "278999927969-3ehs13an70b65tatvrn5cju01rllf2jp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.adminwavesoffood",
+            "certificate_hash": "9bc522a648188e66a6e1eb01ea0abaf093a81f4d"
+          }
+        },
+        {
+          "client_id": "278999927969-uc20lm1f3vjrks2a4ph5f6ff95voe0kl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI25WyDAiPO8XnrRdnspZkD04k0yahR9k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "278999927969-uc20lm1f3vjrks2a4ph5f6ff95voe0kl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
